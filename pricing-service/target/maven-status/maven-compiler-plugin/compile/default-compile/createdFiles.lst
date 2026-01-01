@@ -1,0 +1,3 @@
+com\example\pricing\controller\PricingController.class
+com\example\pricing\PricingServiceApplication.class
+com\example\pricing\service\PricingService.class

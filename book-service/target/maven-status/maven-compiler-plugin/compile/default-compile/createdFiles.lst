@@ -1,0 +1,8 @@
+com\example\book\controller\BookController.class
+com\example\book\BookServiceApplication.class
+com\example\book\service\BookService$BorrowResult.class
+com\example\book\entity\Book.class
+com\example\book\service\BookService.class
+com\example\book\config\AppConfig.class
+com\example\book\repository\BookRepository.class
+com\example\book\service\PricingServiceClient.class
